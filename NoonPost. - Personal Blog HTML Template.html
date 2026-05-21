@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+	<!-- Meta -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- favicon -->
+    <link rel="icon" sizes="16x16" href="https://demo.xerago.com/website/adobedeveloper/Blog/assets/img/favicon.png">
+
+    <!-- Title -->
+    <title> NoonPost. - Personal Blog HTML Template </title>
+    
+    <!-- Font Google -->
+    <link href="./css" rel="stylesheet">
+    
+    <!-- CSS Plugins -->
+    <link rel="stylesheet" href="./all.css">
+    <link rel="stylesheet" href="./elegant-font-icons.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="./owl.carousel.css">
+    
+    <!-- main style -->
+    <link rel="stylesheet" href="./style.css">
+	 <script async="" src="./gtm.js.download"></script><script src="./jquery-3.6.0.min.js.download"></script>
+    <link rel="stylesheet" href="./custom.css">
+	
+	<script src="./DiscoverSDK_local.js.download"></script>
+    <script src="./custom.js"></script>
+	<script src="./launch-965b9bb44e43-development.min.js.download" async=""></script>
+	<script>
+	window.adobeDataLayer = window.adobeDataLayer || [];
+	if(localStorage.getItem('buttonclick')){
+		window.adobeDataLayer.push({
+		"event": "Internal Campaign Clicks",
+		"CTA": {
+			"name": localStorage.getItem('buttonclick'),
+			"category": "Header"
+		}
+	});
+	localStorage.removeItem('buttonclick')
+	}
+		window.addEventListener('load',function(){
+		window.adobeDataLayer.push({
+		"event": "Page Load",
+		"pageInfo": {
+			"name": document.title,
+			"url": location.href,
+			"applicationStatus": "Test"
+		}
+		});
+		$('.nav-link').on('click',function(){
+			var a = $(this).text();
+			localStorage.setItem('buttonclick',a);
+		})
+	})
+	
+	</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://demo-app-testing-flutter-tagging-server-929780518473.asia-south2.run.app/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NWTBXNK3');</script>
+<script src="./AppMeasurement.min.js.download" async=""></script><script src="./AppMeasurement_Module_ActivityMap.min.js.download" async=""></script><script src="chrome-extension://liecbddmkiiihnedobmlmillhodjkdmb/js/recordConsoleEvents.js"></script></head>
+
+<body> 
+     <!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5P3ZG7N"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+    <!--loading -->
+    
+    <!--/-->
+
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <!--logo-->
+            <div class="logo">
+                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/index.html">
+                    <img src="./logo-dark.png" alt="" class="logo-dark">
+                    <img src="./logo-white.png" alt="" class="logo-white">
+                </a>
+            </div>
+            <!--/-->
+    
+            <!--navbar-collapse-->
+            <div class="collapse navbar-collapse" id="main_nav">
+                <ul class="navbar-nav ml-auto mr-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active" href="https://demo.xerago.com/website/adobedeveloper/Blog/index.html"> Home </a>
+                    </li>
+    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html"> Blog </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html"> Posts Features </a>
+                    </li>
+    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="https://demo.xerago.com/website/adobedeveloper/Blog/about.html">About </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://demo.xerago.com/website/adobedeveloper/Blog/contact.html"> Contact </a>
+                    </li>
+                </ul>
+            </div>
+            <!--/-->
+    
+            <!--navbar-right-->
+            <div class="navbar-right ml-auto">
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox">
+                        <div class="slider round"></div>
+                    </label>
+                </div>
+                <div class="social-icones">
+                    <ul class="list-inline">
+                        <li>
+                            <a href="https://www.facebook.com/">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </li>
+                        <li>
+                                <a href="https://twitter.com/?lang=en">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+    
+                <div class="search-icon">
+                    <i class="icon_search"></i>
+                </div>
+    
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main_nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!--/-->
+    
+    <!--category-->
+    <section class="categorie-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="categorie-title"> 
+                         <small>
+                            <a href="https://demo.xerago.com/website/adobedeveloper/Blog/index.html">Home</a>
+                            <span class="arrow_carrot-right"></span> Food
+                        </small>
+                        <h3>Category : <span> Food</span></h3>
+                        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Incidunt quae explicabo, ducimus necessitatibus eum aut enim modi
+                            saepe perspiciatis fugit
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--blog-grid-->
+    <section class="blog-grid">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-8 mt-30">
+                    <div class="row" id="grid-row">
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-1-->
+                            <div class="post-card" data-category="food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./7.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">7 Dinner Recipes for a Date Night at Home</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                         Odit quam atque ipsa laborum sunt distinctio...</p>
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-2-->
+                            <div class="post-card" data-category="Food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./1(1).jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">Enjoy My Favourite Molten Chocolate Cake</a>
+                                    </h5>
+
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-3-->
+                            <div class="post-card" data-category="Travel">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./3.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">
+                                        Travel</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">Lemony Olive Oil Banana Fruit's Salad</a>
+                                    </h5>
+
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-4-->
+                            <div class="post-card" data-category="Lifestyle" >
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./10.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Lifestyle</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">7 Dinner Recipes for a Date Night at Home</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-5-->
+                            <div class="post-card" data-category="Food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./4.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">How To Make Morocco's Bread In Five Steps?</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-6-->
+                            <div class="post-card" data-category="Food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./7.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">how to make a Healthy Sandwich for Kids at home?</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-7-->
+                            <div class="post-card" data-category="Food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./5.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">How To Make Burger And French Fries At Home?</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+                        <div class="col-lg-6 col-md-6">
+                            <!--Post-8-->
+                            <div class="post-card" data-category="Food">
+                                <div class="post-card-image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./9.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="post-card-content">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html" class="categorie">Food</a>
+                                    <h5>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">How To Prepare A Royal Healthy Breakfast At Home</a>
+                                    </h5>
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quam atque ipsa laborum sunt distinctio...</p>
+                    
+                                    <div class="post-card-info">
+                                        <ul class="list-inline">
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">
+                                                    <img src="./1.jpg" alt="">
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/author.html">David Smith</a>
+                                            </li>
+                                            <li class="dot"></li>
+                                            <li>January 15, 2021</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/-->
+                        </div>
+
+                        <!--pagination-->
+                        <div class="col-lg-12">
+                            <div class="pagination mt--10">
+                                <ul class="list-inline">
+                                    <li class="active">
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">1</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">2</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">3</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">4</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                            <i class="arrow_carrot-2right"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        <!--/-->
+                        </div> 
+                    </div>
+                </div>
+                <div class="col-lg-4 max-width">
+                    <!--widget-latest-posts-->
+                    <div class="widget ">
+                        <div class="w-100" id="filter"></div>
+                        <div class="section-title">
+                            <h5>Latest Posts</h5>
+                        </div>
+                        <ul class="widget-latest-posts">
+                            <li class="last-post">
+                                <div class="image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./1(2).jpg" alt="...">
+                                    </a>
+                                </div>
+                                <div class="nb">1</div>
+                                <div class="content">
+                                    <p>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">5 Things I Wish I Knew Before Traveling to Malaysia</a>
+                                    </p>
+                                    <small>
+                                        <span class="icon_clock_alt"></span> January 15, 2021</small>
+                                </div>
+                            </li>
+                            <li class="last-post">
+                                <div class="image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./2.jpg" alt="...">
+                                    </a>
+                                </div>
+                                <div class="nb">2</div>
+                                <div class="content">
+                                    <p>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">Everything you need to know about visiting the Amazon.</a>
+                                    </p>
+                                    <small>
+                                        <span class="icon_clock_alt"></span> January 15, 2021</small>
+                                </div>
+                            </li>
+                            <li class="last-post">
+                                <div class="image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./3(1).jpg" alt="...">
+                                    </a>
+                                </div>
+                                <div class="nb">3</div>
+                                <div class="content">
+                                    <p>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">How to spend interesting vacation after hard work?</a>
+                                    </p>
+                                    <small>
+                                        <span class="icon_clock_alt"></span> January 15, 2021</small>
+                                </div>
+                            </li>
+                            <li class="last-post">
+                                <div class="image">
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">
+                                        <img src="./4(1).jpg" alt="...">
+                                    </a>
+                                </div>
+                                <div class="nb">4</div>
+                                <div class="content">
+                                    <p>
+                                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/post-default.html">10 Best and Most Beautiful Places to Visit in Italy</a>
+                                    </p>
+                                    <small>
+                                        <span class="icon_clock_alt"></span> January 15, 2021</small>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <!--/-->
+                    
+                    <!--widget-categories-->
+                    <div class="widget">
+                        <div class="section-title">
+                            <h5>Categories</h5>
+                        </div>
+                        <ul class="widget-categories">
+                            <li>
+                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#" class="categorie">Livestyle</a>
+                                <span class="ml-auto">22 Posts</span>
+                            </li>
+                            <li>
+                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#" class="categorie">Travel</a>
+                                <span class="ml-auto">18 Posts</span>
+                            </li>
+                            <li>
+                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#" class="categorie">Food</a>
+                                <span class="ml-auto">14 Posts</span>
+                            </li>
+                            <li>
+                                <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#" class="categorie">fashion</a>
+                                <span class="ml-auto">10 Posts</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!--widget-instagram-->
+                    <div class="widget">
+                        <div class="section-title">
+                            <h5>Instagram</h5>
+                        </div>
+                        <ul class="widget-instagram">
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./1(3).jpg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./2(1).jpg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./3(2).jpg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./4(2).jpg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./5(1).jpg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="image" href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                                    <img src="./6.jpg" alt="">
+                                </a>
+                            </li>
+                        </ul>
+                    
+                    </div>
+                    <!--widget-tags-->
+                    <div class="widget">
+                        <div class="section-title">
+                            <h5>Tags</h5>
+                        </div>
+                        <div class="widget-tags">
+                            <ul class="list-inline">
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">Travel</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">Nature</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">tips</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">forest</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">beach</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">fashion</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">livestyle</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">healty</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">food</a>
+                                </li>
+                                <li>
+                                    <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html">breakfast</a>
+                                </li>
+                    
+                            </ul>
+                        </div>
+                    </div>
+                    <!--/-->
+                    
+                </div>
+            </div>
+        </div>
+    </section><!--/-->
+
+    <!--newslettre-->
+    <section class="newslettre">
+        <div class="container-fluid">
+            <div class="newslettre-width text-center">
+                <div class="newslettre-info">
+                    <h5>Subscribe to our Newslatter</h5>
+                    <p> Sign up for free and be the first to get notified about new posts. </p>
+                </div>
+                <form class="newslettre-form" onsubmit="return subvalidate();">
+                    <div class="form-flex">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your email adress" required="required" id="subemail" fdprocessedid="1n2sbf">
+                        </div>
+                        <button class="submit-btn" type="submit" fdprocessedid="68gtk">Subscribe</button>
+                    </div>
+                </form>
+                <div class="social-icones">
+                    <ul class="list-inline">
+                        <li>
+                            <a href="https://www.facebook.com/" target="_target">
+                                <i class="fab fa-facebook-f"></i>Facebook</a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com/?lang=en" target="_target">
+                                <i class="fab fa-twitter"></i>Twitter </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/" target="_target">
+                                <i class="fab fa-instagram"></i>Instagram </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/" target="_target">
+                                <i class="fab fa-youtube"></i>Youtube</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!--footer-->
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="copyright">
+                        <p>© Copyright 2021
+                            <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">Xerago</a>, All rights reserved.</p>
+                    </div>
+                    <div class="back">
+                        <a href="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#" class="back-top" style="display: none;">
+                            <i class="arrow_up"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!--Search-form-->
+    <div class="search">
+        <div class="container-fluid">
+            <div class="search-width  text-center">
+                <button type="button" class="close">
+                    <i class="icon_close"></i>
+                </button>
+                <form class="search-form" action="https://demo.xerago.com/website/adobedeveloper/Blog/blog-grid.html#">
+                    <input type="search" value="" placeholder="What are you looking for?">
+                    <button type="submit" class="search-btn">search</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!--/-->
+
+  
+  
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="./jquery-3.5.0.min.js.download"></script>
+    <script src="./popper.min.js.download"></script>
+    <script src="./bootstrap.min.js.download"></script>
+    
+    <!-- JS Plugins  -->
+    <script src="./ajax-contact.js.download"></script>
+    <script src="./owl.carousel.min.js.download"></script>
+    <script src="./switch.js.download"></script>
+    
+    <!-- JS main  -->
+    <script src="./main.js.download"></script>
+
+    <script>
+
+        $(document).on('click','#main_nav ul > li a,div.post-card-content > h5 a,body div.social-icones > ul li a,body section.section.pt-50 > div.content > p a,body nav > div.social-icones > ul > li > a i,body div.content > p a,body div ul > li a',function(e){
+
+        var newset = $(this).text().trim().toLowerCase().split(' ').join('_')
+        console.log(newset);
+        });
+        function subvalidate(){
+    var subemail = document.getElementById("subemail").value;
+    if(subemail!=""){
+
+alert("Subscribe Successfully!");
+console.log("Subscribe Email");
+}
+        }
+    </script>
+
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
